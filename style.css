@@ -1,0 +1,65 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Microsoft YaHei", sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px 30px;
+  max-width: 360px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,.2);
+}
+
+.name {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 8px;
+  min-height: 30px;
+}
+
+.bio {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 24px;
+}
+
+.links { display: flex; gap: 12px; justify-content: center; }
+
+.links a {
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #667eea;
+  border: 1px solid #667eea;
+  transition: all .3s ease;
+  display: inline-block;
+}
+
+.links a:hover {
+  background: #667eea;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102,126,234,.4);
+}
+
+#typeTarget::after {
+  content: "|";
+  animation: blink .8s infinite;
+  color: #667eea;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
